@@ -61,8 +61,8 @@ A full-stack, feature-rich video conferencing web application inspired by **Zoom
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/<your-username>/<repo-name>.git
-   cd <repo-name>
+   git clone https://github.com/Aakashsawwase/video-conferencing-.git
+   cd video-conferencing-
    ```
 
 2. **Install all dependencies**:
@@ -153,6 +153,3 @@ npm start
 ```
 
 ---
-
-## 📄 License
-This project is open-source and available under the [ISC License](LICENSE).
